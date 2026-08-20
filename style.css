@@ -1,0 +1,364 @@
+/* Базовые настройки и переменные */
+:root {
+    --color-bg: #FBF9F6; /* Уютный теплый белый фон */
+    --color-text: #3A3532; /* Мягкий черный для текста */
+    --color-text-light: #706B68;
+    --color-accent: #E88359; /* Благородный мандариновый/персиковый */
+    --color-accent-hover: #D16B42;
+    --color-card-bg: #FFFFFF;
+    
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-text: 'Montserrat', sans-serif;
+    
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-text);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.btn-primary {
+    background-color: var(--color-accent);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(232, 131, 89, 0.3);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(232, 131, 89, 0.4);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--color-accent);
+    border: 1px solid var(--color-accent);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-accent);
+    color: #fff;
+}
+
+.btn-large {
+    padding: 16px 40px;
+    font-size: 1.1rem;
+}
+
+/* Шапка */
+.header {
+    background-color: var(--color-bg);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.logo span {
+    color: var(--color-accent);
+}
+
+/* Скрываем меню на мобильных, оставляем только лого и кнопку */
+.nav {
+    display: none; 
+}
+
+/* Главный экран */
+.hero {
+    /* Вместо ссылки на картинку ставь свою! */
+    background: linear-gradient(rgba(251, 249, 246, 0.8), rgba(251, 249, 246, 0.8)), url('https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&q=80&w=1600') center/cover no-repeat;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+/* Услуги */
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.service-card {
+    background-color: var(--color-card-bg);
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+    transition: var(--transition);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(232, 131, 89, 0.08);
+}
+
+.service-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+}
+
+/* Преимущества */
+.advantages {
+    background-color: var(--color-text); /* Темный фон для контраста */
+    color: #fff;
+}
+
+.text-white {
+    color: var(--color-bg);
+}
+
+.adv-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+}
+
+.adv-item h4 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: var(--color-accent);
+}
+
+.adv-item p {
+    font-size: 0.95rem;
+    color: #ddd;
+}
+
+/* Прайс-лист */
+.price-list {
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 20px;
+}
+
+.price-name {
+    font-weight: 500;
+}
+
+.price-line {
+    flex-grow: 1;
+    border-bottom: 1px dotted var(--color-text-light);
+    margin: 0 15px;
+    opacity: 0.5;
+}
+
+.price-value {
+    font-weight: 600;
+    color: var(--color-accent);
+    white-space: nowrap;
+}
+
+.price-btn-wrap {
+    text-align: center;
+}
+
+/* Подвал */
+.footer {
+    background-color: #fff;
+    padding: 60px 0 20px;
+    border-top: 1px solid #eee;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-desc {
+    color: var(--color-text-light);
+    margin: 15px 0 25px;
+}
+
+.contacts-list p {
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.socials a {
+    color: var(--color-accent);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.socials a:hover {
+    color: var(--color-accent-hover);
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 300px;
+    background-color: #eee;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-light);
+    font-weight: 500;
+}
+
+.footer-bottom {
+    text-align: center;
+    color: var(--color-text-light);
+    font-size: 0.85rem;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+/* ---- АДАПТИВНОСТЬ (Desktop & Tablet) ---- */
+
+@media (min-width: 768px) {
+    .hero h1 {
+        font-size: 4.5rem;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .adv-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    /* Возвращаем меню навигации на ПК */
+    .nav {
+        display: block;
+    }
+    
+    .nav-list {
+        display: flex;
+        gap: 30px;
+    }
+    
+    .nav-list a:hover {
+        color: var(--color-accent);
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+    
+    .map-placeholder {
+        height: 100%;
+        min-height: 350px;
+    }
+}
